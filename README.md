@@ -10,7 +10,6 @@ This repository contains runnable, self-contained notebooks for training and inf
 - `aru-net-brats2018.ipynb`: ARU-Net experiment tailored for BraTS 2018 (TensorFlow/Keras).
 - `aru-net-brats2019.ipynb`: ARU-Net experiment tailored for BraTS 2019 (TensorFlow/Keras).
 - `aru_net_brats2020.ipynb`: ARU-Net experiment tailored for BraTS 2020 (TensorFlow/Keras).
-- `latup-doudt.ipynb`: Additional experiments/utilities (TensorFlow/Keras) that support data loading, augmentation, or ablations.
 - `Aru-net.pdf`, `Aru-net Architecture.pdf`, `ARU.pptx`: Slides and papers for ARU-Net design and results.
 
 ### What you can do with this project
